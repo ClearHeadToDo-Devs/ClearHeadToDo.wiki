@@ -20,7 +20,7 @@ being considered hurtful by
 
 Despite these warnings, organizations and individuals adopted the waterfall
 model for decades to come, and many leaders still hold that waterfall is a
-"tried and tested method of delivering on projects on time and under budget".
+"tried and tested method of delivering projects on time and under budget".
 
 On the personal level, I think waterfall speaks to the common human fallacy of
 control. It's tempting to believe we can plan every detail of important projects
@@ -44,8 +44,8 @@ David Allen's key insights came in multiple forms:
       elaborated below.
 2. He clarified that productivity is about an individual's ability to focus on
    truly high priority goals, and that this can only be done by reflecting
-   periodically on shifting goals, and ensuring that all "busy" work is
-   encapsulated in a trust system.
+   periodically within our varying categories of life, and ensuring that all "busy" work is
+   encapsulated in a trusted system.
 3. Finally, he highlighted the link between our traditional understanding of
    "productivity", and the natural human cycles we go through to solve a problem
    (capture -> clarify -> organize -> reflect -> engage)
@@ -75,8 +75,8 @@ also started to emerge at scale.
   time organizing their tasks, and not enough time DOING tasks.
 - While GTD makes the fundamental paradigm change to recurring reflection
   processes, it is still steeped in waterfall semantics and habits. Work is
-  still understood in terms of projects, and tasks are measured by projected
-  duration vs actual duration, which can still lead to a feeling of calendar
+  still understood in terms of projects, and tasks are either measured against a
+  due date, or not measured at all, which can still lead to a feeling of calendar
   acrobatics to "schedule" the many tasks we may need to achieve.
 
 ## The Rise of Agile
@@ -96,7 +96,7 @@ followed this same path of converting our waterfall-style planning of entire
 projects up-front, to a more cyclical approach to productivity that focuses on
 periodic rituals over big-bang design sessions.
 
-Like GTD, Agile frameworks like Scrum break work into individual "sprints" which can range from 2
+Like GTD, Agile frameworks such as Scrum break work into individual "sprints" which can range from 2
 weeks, to 4 weeks at the longer end. This planning methodology has become
 standard in modern enterprises, and has proven to be a significant improvement
 for the majority of adopters.
@@ -128,3 +128,20 @@ Almost all Agile Frameworks brought out some more major productivity insights:
     - this avoids the calendar acrobatics which often define waterfall projects,
 	as teams would feel they were running from task-to-task to meet a
 	never-ending list of arbitrary due dates.
+
+Agile has also spawned hundred of software services which have promised a
+complete agile workflow for teams and organizations without and even outside of
+software have begun transitioning to an agile mindset. Again, while productivity
+and satisfaction have overall increased, organizations have also gained enough
+experience to articulate the bad points of some of the most popular Agile
+Frameworks:
+
+- As many agile frameworks gain maturity, they also expand the role it takes up
+    in the organization, and restricts the requirements for the ever-increasing
+    amount of roles and rituals. This results in a framework that, ironically
+    enough, can make some agile teams *less* agile than when they were a
+    traditional waterfall team.
+- Agile similarly has very little to say on the discipline of engaging with
+    work, other than "leave it to the team", but this is little help when the
+    team (or individual) is having trouble organizing tasks within given
+    stories.
