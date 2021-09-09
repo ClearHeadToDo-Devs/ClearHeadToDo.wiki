@@ -46,7 +46,10 @@ David Allen's key insights came in multiple forms:
    truly high priority goals, and that this can only be done by reflecting
    periodically within our varying categories of life, and ensuring that all "busy" work is
    encapsulated in a trusted system.
-3. Finally, he highlighted the link between our traditional understanding of
+3. The importance of context was reinforced. Many Tasks require a specific
+   context (at the grocery store, at the office, etc...) and that a really good
+   system will surface tasks during the proper *context*.
+4. Finally, he highlighted the link between our traditional understanding of
    "productivity", and the natural human cycles we go through to solve a problem
    (capture -> clarify -> organize -> reflect -> engage)
 
@@ -145,3 +148,74 @@ Frameworks:
     work, other than "leave it to the team", but this is little help when the
     team (or individual) is having trouble organizing tasks within given
     stories.
+- Without proper reflection and feedback, agile can quickly become a story
+    factory. Teams hum along, completing stories at record pace, but only after
+    months of development do they realize they had stopped building what the
+    customer asked for 3 releases ago.
+
+The conversation around Agile's ideal state is still ongoing, with several of
+the original agile founds falling on one side or another on small organizational
+conventions.
+
+Agile allows teams to enter a state of "flow" much easier than a waterfall
+model, and despite problems with reflection and feedback, Agile has proven that
+cyclical work models create a more sustainable and high-quality amount of work
+than waterfall ever could.
+
+### Comparing GTD to Agile
+
+Despite their differing scopes (GTD for Individuals and Agile for teams) we can
+see a common through-line that has informed the evolution of Productivity as a
+study.
+
+Specifically, the insight that a "project" should be understood as a range of
+smaller cycles, rather than a single, rigorous timeline.
+
+While this allows work to begin quickly, both methodologies run the risk of
+letting projects progress without proper foresight and quality built into the
+targeted product or end-goal.
+
+- adherents also report difficulty with ever-changing priorities. While a single
+    plan can seem comforting, it can be difficult to potentially shift priority
+    every cycle.
+- in addition, agile systems can feel difficult to keep up with due to the high
+    amount of daily work required to keep lists up-to-date. Whereas waterfall
+    only asks the person to plan the project up-front and then just "follow the
+    plan" to completion, agile requires a person to be more aware of their
+    various projects within the short term.
+
+Both methodologies attempt to manage these pain points through periodic
+reflection rituals. For GTD, your weekly review is the single time to process
+task lists, and plan your upcoming days. While Agile utilizes the sprint review
+to check a team's progress and plan the upcoming sprint (different
+implementations may or may not split the reflection on the previous sprint, and
+planning for the upcoming sprint in separate meetings).
+
+These reflection meetings have come to be understood as the Critical Success
+Factor for whether or not an individual/organization adopts this new, cyclical
+way of working.
+
+How to solve this periodic reflection problem is a core discussion within the
+productivity discussion, and while several solutions have arisen, they have been
+met with variable rates of effectiveness. 
+
+For fairness, I will list some of the top solutions below:
+
+1. Timeblocking: a subset of productivity methods extol the value of
+   calendar-based planning, you block out an hour or half an hour to do your
+   weekly review and just ensure focus during those times.
+2. deepwork (more on this later): Deepwork relies on the setting up work periods
+   (like a work time) where you focus on whatever needs to get done, with the
+   strict understanding that you will stop working at the end of this work.
+   1. this meaning extends to other parts of life as well, making space for
+      periodic reflection is important in the deep work model. Importantly, what
+      composes this time can be decided at the actual point, without designating
+      a specific task.
+3. context-based workflows: GTD practitioners utilize context to manage
+   productivity in-between the larger tasks in life. Waiting in line at the
+   doctor's office? Many pieces of a weekly review can be completed on a phone
+   if a user's workflow allows it. In theory, these small tasks completed during
+   wait time and other small inconveniences in life can complete most or all of
+   our periodic reflection within our busy lives.
+
+
