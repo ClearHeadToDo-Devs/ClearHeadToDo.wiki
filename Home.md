@@ -44,11 +44,11 @@ David Allen's key insights came in multiple forms:
       elaborated below.
 2. He clarified that productivity is about an individual's ability to focus on
    truly high priority goals, and that this can only be done by reflecting
-   periodically within our varying categories of life, and ensuring that all "busy" work is
-   encapsulated in a trusted system.
+   periodically within our varying categories of life, and ensuring that all
+   "busy" work is encapsulated in a trusted system.
 3. The importance of context was reinforced. Many Tasks require a specific
    context (at the grocery store, at the office, etc...) and that a really good
-   system will surface tasks during the proper *context*.
+   system will surface tasks during the proper _context_.
 4. Finally, he highlighted the link between our traditional understanding of
    "productivity", and the natural human cycles we go through to solve a problem
    (capture -> clarify -> organize -> reflect -> engage)
@@ -79,8 +79,8 @@ also started to emerge at scale.
 - While GTD makes the fundamental paradigm change to recurring reflection
   processes, it is still steeped in waterfall semantics and habits. Work is
   still understood in terms of projects, and tasks are either measured against a
-  due date, or not measured at all, which can still lead to a feeling of calendar
-  acrobatics to "schedule" the many tasks we may need to achieve.
+  due date, or not measured at all, which can still lead to a feeling of
+  calendar acrobatics to "schedule" the many tasks we may need to achieve.
 
 ## The Rise of Agile
 
@@ -99,38 +99,38 @@ followed this same path of converting our waterfall-style planning of entire
 projects up-front, to a more cyclical approach to productivity that focuses on
 periodic rituals over big-bang design sessions.
 
-Like GTD, Agile frameworks such as Scrum break work into individual "sprints" which can range from 2
-weeks, to 4 weeks at the longer end. This planning methodology has become
-standard in modern enterprises, and has proven to be a significant improvement
-for the majority of adopters.
+Like GTD, Agile frameworks such as Scrum break work into individual "sprints"
+which can range from 2 weeks, to 4 weeks at the longer end. This planning
+methodology has become standard in modern enterprises, and has proven to be a
+significant improvement for the majority of adopters.
 
 Almost all Agile Frameworks brought out some more major productivity insights:
 
 - Precise planning around Stories (the Agile equivalent of projects) is a fool's
-    errand, humans are unable to precisely predict story timelines any further
-    than a week or two.
-    - However, we CAN make statements about how difficult a given story is when
-	compared to the difficult of other stories given to the team. This
-	creates a data-driven culture where teams organically 
-	improve their forecasting ability through the repeated comparison of
-	stories through a story point system.
-	- while initially difficult to reason about compared to strict
-	    timelines, story points represent an evolution in forecasting that
-	    takes the uncertainty of the world into account, and also allowed
-	    for effective story prioritization since leaders can reason around
-	    the perceived scale and *uncertainty* of stories rather than an
-	    often ill-informed timeline built at the start of a project.
-- Humans think in terms of *stories*, NOT projects. Projects think in terms of
-    tasks and completing an end task (ex: release the product), while help a
-    team visualize the end-state of the world after the completion of that
-    story, often time revolving around individual interactions or features.
+  errand, humans are unable to precisely predict story timelines any further
+  than a week or two.
+  - However, we CAN make statements about how difficult a given story is when
+    compared to the difficult of other stories given to the team. This creates a
+    data-driven culture where teams organically improve their forecasting
+    ability through the repeated comparison of stories through a story point
+    system.
+  - while initially difficult to reason about compared to strict timelines,
+    story points represent an evolution in forecasting that takes the
+    uncertainty of the world into account, and also allowed for effective story
+    prioritization since leaders can reason around the perceived scale and
+    _uncertainty_ of stories rather than an often ill-informed timeline built at
+    the start of a project.
+- Humans think in terms of _stories_, NOT projects. Projects think in terms of
+  tasks and completing an end task (ex: release the product), while help a team
+  visualize the end-state of the world after the completion of that story, often
+  time revolving around individual interactions or features.
 - Tasks should only have a due date if there is a clear, present, objective date
-    by which a task must be completed. Other than that, tasks should have a
-    loose duration prediction, but should otherwise be left to the individual to
-    schedule it as long as it falls within the sprint.
-    - this avoids the calendar acrobatics which often define waterfall projects,
-	as teams would feel they were running from task-to-task to meet a
-	never-ending list of arbitrary due dates.
+  by which a task must be completed. Other than that, tasks should have a loose
+  duration prediction, but should otherwise be left to the individual to
+  schedule it as long as it falls within the sprint.
+  - this avoids the calendar acrobatics which often define waterfall projects,
+    as teams would feel they were running from task-to-task to meet a
+    never-ending list of arbitrary due dates.
 
 Agile has also spawned hundred of software services which have promised a
 complete agile workflow for teams and organizations without and even outside of
@@ -140,18 +140,17 @@ experience to articulate the bad points of some of the most popular Agile
 Frameworks:
 
 - As many agile frameworks gain maturity, they also expand the role it takes up
-    in the organization, and restricts the requirements for the ever-increasing
-    amount of roles and rituals. This results in a framework that, ironically
-    enough, can make some agile teams *less* agile than when they were a
-    traditional waterfall team.
+  in the organization, and restricts the requirements for the ever-increasing
+  amount of roles and rituals. This results in a framework that, ironically
+  enough, can make some agile teams _less_ agile than when they were a
+  traditional waterfall team.
 - Agile similarly has very little to say on the discipline of engaging with
-    work, other than "leave it to the team", but this is little help when the
-    team (or individual) is having trouble organizing tasks within given
-    stories.
+  work, other than "leave it to the team", but this is little help when the team
+  (or individual) is having trouble organizing tasks within given stories.
 - Without proper reflection and feedback, agile can quickly become a story
-    factory. Teams hum along, completing stories at record pace, but only after
-    months of development do they realize they had stopped building what the
-    customer asked for 3 releases ago.
+  factory. Teams hum along, completing stories at record pace, but only after
+  months of development do they realize they had stopped building what the
+  customer asked for 3 releases ago.
 
 The conversation around Agile's ideal state is still ongoing, with several of
 the original agile founds falling on one side or another on small organizational
@@ -176,13 +175,13 @@ letting projects progress without proper foresight and quality built into the
 targeted product or end-goal.
 
 - adherents also report difficulty with ever-changing priorities. While a single
-    plan can seem comforting, it can be difficult to potentially shift priority
-    every cycle.
+  plan can seem comforting, it can be difficult to potentially shift priority
+  every cycle.
 - in addition, agile systems can feel difficult to keep up with due to the high
-    amount of daily work required to keep lists up-to-date. Whereas waterfall
-    only asks the person to plan the project up-front and then just "follow the
-    plan" to completion, agile requires a person to be more aware of their
-    various projects within the short term.
+  amount of daily work required to keep lists up-to-date. Whereas waterfall only
+  asks the person to plan the project up-front and then just "follow the plan"
+  to completion, agile requires a person to be more aware of their various
+  projects within the short term.
 
 Both methodologies attempt to manage these pain points through periodic
 reflection rituals. For GTD, your weekly review is the single time to process
@@ -197,7 +196,7 @@ way of working.
 
 How to solve this periodic reflection problem is a core discussion within the
 productivity discussion, and while several solutions have arisen, they have been
-met with variable rates of effectiveness. 
+met with variable rates of effectiveness.
 
 For fairness, I will list some of the top solutions below:
 
@@ -217,5 +216,10 @@ For fairness, I will list some of the top solutions below:
    if a user's workflow allows it. In theory, these small tasks completed during
    wait time and other small inconveniences in life can complete most or all of
    our periodic reflection within our busy lives.
+
+Priority 1 = Critical
+Priority 2 = Urgent
+Priority 3 = Important
+Priority 4 = Optional
 
 
